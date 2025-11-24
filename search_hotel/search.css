@@ -1,0 +1,115 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', sans-serif;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+.logo{
+    font-size: 1.9rem;
+    font-weight: bold ;
+    display: inline-block;
+    margin: 2rem 3rem ;
+}
+
+.logo1{
+    color: #0529AA;
+}
+
+.logo2{
+    color: #D27722;
+}
+
+.search-form{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 25px;
+    padding: 20px;
+    max-width: 1000px;
+    margin: -15px auto;
+}
+
+.search-input{
+    flex: 1 1 250px;
+    min-width: 250px;
+    background: white;
+    border: 1px solid #333;
+    padding: 10px 20px;
+    box-shadow: 5px 8px 10px rgba(0, 0, 0, 0.15);
+    color: #666;
+    font-size: 0.8rem;
+    border-radius: 40px;
+}
+
+.search-input i{
+    font-size: 0.8rem;
+    color: #666;
+    margin-right: 5px;
+}
+
+.tempat-input{
+    border: none;
+    outline: none;
+    background: none;
+    border-bottom: 2px solid #D27722;
+    width: 100%;
+    box-sizing: border-box;
+    color: #666;
+    font-size: 1rem;
+    color: #333;
+    font-weight: medium;
+    padding-bottom: 3px;
+    padding-top: 5px;
+    margin-top: 5px;
+}
+
+.tempat-input:focus{
+   border-bottom-color: #863800;
+}
+
+button{
+    display: flex;
+    border: none;
+    cursor: pointer;
+    background-color: #D27722;
+    font-size: 1.5rem;
+    border-radius: 40px;
+    padding: 15px;
+    margin-top: 8px;
+    justify-content: center;
+    align-items: center;
+    transition: background-color 0.3s;
+}
+
+button:hover{
+    background-color: #b8691f;
+}
+
+.logo-hotel{
+    font-size: 1.9rem;
+    font-weight: bold ;
+    display: inline-block;
+    margin: 2rem 3rem ;
+}
+
+.hotel-1{
+    color: #0529AA;
+}
+
+.hotel-2{
+    color: #D27722;
+}
+
+.hotel-icon{
+    color: #D27722;
+    box-shadow: #333 1px solid;
+    box-sizing: border-box;
+}

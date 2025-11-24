@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset='utf-8'>
+  <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+  <title>Page Title</title>
+  <meta name='viewport' content='width=device-width, initial-scale=1'>
+  <link rel='stylesheet' type='text/css' media='screen' href='styles.css'>
+  <script src='main.js'></script>
+</head>
+<body>
+<div class="search-container">
+
+    <!-- Row 1: Jenis Perjalanan -->
+<div class="trip-type">
+    <label><input type="radio" name="trip" id="oneWay" checked> Sekali Jalan</label>
+<div class="input-box" id="returnBox">
+    <label>Pulang</label>
+    <input type="date">
+</div>
+
+    <label><input type="radio" name="trip"> Multi Kota</label>
+</div>
+
+
+    <!-- Row 2: Search Bar -->
+    <div class="search-bar">
+
+        <div class="input-box">
+            <label>Dari</label>
+            <input type="text" placeholder="Jakarta (CGK)">
+        </div>
+
+        <div class="input-box">
+            <label>Ke</label>
+            <input type="text" placeholder="Denpasar (DPS)">
+        </div>
+
+        <div class="input-box">
+            <label>Pergi</label>
+            <input type="date">
+        </div>
+
+        <div class="input-box">
+            <label>Pulang</label>
+            <input type="date">
+        </div>
+
+        <div class="input-box">
+            <label>Penumpang</label>
+            <input type="number" min="1" value="1">
+        </div>
+
+        <div class="input-box">
+            <label>Kelas</label>
+            <select>
+                <option>Economy</option>
+                <option>Business</option>
+                <option>First Class</option>
+            </select>
+        </div>
+
+        <button class="search-btn">Cari</button>
+    </div>
+
+</div>
+<script>
+// JS kosong untuk sekarang
+// Bisa dipakai untuk validasi atau AJAX nanti
+
+console.log("Search bar ready!");
+const oneWay = document.getElementById("oneWay");
+const roundTrip = document.getElementById("roundTrip");
+const returnBox = document.getElementById("returnBox");
+
+// Saat halaman pertama dibuka, pastikan pulang disembunyikan
+returnBox.style.display = "none";
+
+// Klik Sekali Jalan → pulang hilang
+oneWay.addEventListener("change", () => {
+    returnBox.style.display = "none";
+});
+
+// Klik Pergi Pulang → pulang muncul
+roundTrip.addEventListener("change", () => {
+    returnBox.style.display = "block";
+});
+</script>
+</body>
+</html>
